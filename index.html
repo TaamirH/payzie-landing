@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Payzie - Your Wallet, Supercharged. Discover personalized deals based on your credit cards and save money effortlessly. Join the waitlist for early access.">
+    <meta name="keywords" content="payzie, credit card deals, savings app, wallet app, personalized deals, fintech">
+    <meta name="author" content="Payzie">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://payzie.com/">
+    <meta property="og:title" content="Payzie - Your Wallet, Supercharged">
+    <meta property="og:description" content="Never miss a deal. Get personalized savings matched to your cards, delivered right when you need them.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://payzie.com/">
+    <meta property="twitter:title" content="Payzie - Your Wallet, Supercharged">
+    <meta property="twitter:description" content="Never miss a deal. Get personalized savings matched to your cards, delivered right when you need them.">
+    
+    <title>Payzie - Your Wallet, Supercharged</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💳</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <line x1="2" y1="10" x2="22" y2="10" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="7" cy="15" r="1" fill="currentColor"/>
+                        <circle cx="10" cy="15" r="1" fill="currentColor"/>
+                    </svg>
+                    <span class="logo-text">Payzie</span>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-menu" id="navMenu">
+                    <a href="#features" class="nav-link" onclick="closeMobileMenu()">Features</a>
+                    <a href="#how-it-works" class="nav-link" onclick="closeMobileMenu()">How It Works</a>
+                    <button class="cta-button nav-cta" onclick="scrollToWaitlist(); closeMobileMenu();">Join Waitlist</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>✨ Coming Soon</span>
+                </div>
+                <h1 class="hero-title">
+                    Your Wallet, <span class="gradient-text">Supercharged</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Never miss a deal. Get personalized savings matched to your cards, 
+                    delivered right when you need them.
+                </p>
+                <div class="hero-cta">
+                    <button class="cta-button primary" onclick="scrollToWaitlist()">
+                        Join the Waitlist
+                    </button>
+                    <button class="cta-button secondary" onclick="scrollToFeatures()">
+                        Learn More
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Secure & Private</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Card Data Shared</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">Free</div>
+                        <div class="stat-label">Forever</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Payzie?</h2>
+            <p class="section-subtitle">Smart savings, effortless experience</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <line x1="2" y1="10" x2="22" y2="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="7" cy="15" r="1" fill="currentColor"/>
+                            <circle cx="10" cy="15" r="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Wallet</h3>
+                    <p class="feature-description">
+                        Add your cards once. We'll find the best deals matched to each card, 
+                        so you always know which one to use.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Location Magic</h3>
+                    <p class="feature-description">
+                        Walk into a mall or store? Get a quiet notification with deals waiting 
+                        for you, just steps away.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">100% Private</h3>
+                    <p class="feature-description">
+                        Your data stays on your device. We never see your card numbers. 
+                        No tracking, no selling your data.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Pay Smart</h3>
+                    <p class="feature-description">
+                        At checkout? Just glance at the app to see which card saves you the most. 
+                        Simple, instant, smart.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Personalized Deals</h3>
+                    <p class="feature-description">
+                        See only deals that match your cards. No spam, no irrelevant offers— 
+                        just savings that actually work for you.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3v18h18" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M7 12l4-4 4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Track Savings</h3>
+                    <p class="feature-description">
+                        Watch your savings grow. See how much you've saved and celebrate 
+                        every smart purchase.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Three simple steps to smarter spending</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Add Your Cards</h3>
+                        <p class="step-description">
+                            Securely add your credit cards and loyalty programs. 
+                            Your data stays on your device—we never see it.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Get Notified</h3>
+                        <p class="step-description">
+                            When you're near a store with deals, we'll send you a quiet 
+                            notification with personalized savings matched to your cards.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Save Instantly</h3>
+                        <p class="step-description">
+                            At checkout, check the app to see which card saves you the most. 
+                            Pay smart, save more, celebrate your savings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section class="waitlist" id="waitlist">
+        <div class="container">
+            <div class="waitlist-content">
+                <h2 class="waitlist-title">Be the First to Save</h2>
+                <p class="waitlist-subtitle">
+                    Join thousands of smart shoppers waiting to unlock effortless savings. 
+                    Get early access when Payzie launches.
+                </p>
+                
+                <form class="waitlist-form" id="waitlistForm">
+                    <div class="form-group">
+                        <label for="email" class="sr-only">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="Enter your email address" 
+                            required
+                            class="form-input"
+                            aria-describedby="email-error"
+                        >
+                        <button type="submit" class="cta-button primary form-submit" id="submitButton">
+                            <span class="button-text">Join Waitlist</span>
+                            <span class="button-spinner" style="display: none;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-dasharray="31.416" stroke-dashoffset="31.416" fill="none" opacity="0.3"/>
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-dasharray="31.416" stroke-dashoffset="23.562" fill="none">
+                                        <animate attributeName="stroke-dashoffset" dur="1s" values="31.416;0;31.416" repeatCount="indefinite"/>
+                                    </circle>
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="form-error" id="email-error" role="alert" aria-live="polite"></div>
+                    <p class="form-note">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
+                            <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                        We respect your privacy. No spam, ever.
+                    </p>
+                </form>
+                
+                <div class="waitlist-success" id="waitlistSuccess" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h3>You're on the list!</h3>
+                    <p>We'll notify you as soon as Payzie is ready. Get ready to save!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <line x1="2" y1="10" x2="22" y2="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="7" cy="15" r="1" fill="currentColor"/>
+                            <circle cx="10" cy="15" r="1" fill="currentColor"/>
+                        </svg>
+                        <span class="logo-text">Payzie</span>
+                    </div>
+                    <p class="footer-tagline">Your Wallet, Supercharged.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link" onclick="openPrivacyPolicy(); return false;">Privacy Policy</a>
+                    <a href="#" class="footer-link" onclick="openTermsOfService(); return false;">Terms of Service</a>
+                    <a href="mailto:taamirhd+payzie@gmail.com" class="footer-link">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Payzie. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" style="display: none;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Legal Documents Modal -->
+    <div class="modal-overlay" id="legalModal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeLegalModal()" aria-label="Close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <div class="modal-body" id="legalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
